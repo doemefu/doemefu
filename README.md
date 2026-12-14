@@ -1,10 +1,10 @@
 # Hi, I'm Dominic 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominic_Furchert-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/dominic-furchert)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominic_Furchert-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/dfurchert/)
 
-Software engineer with a background spanning embedded systems, enterprise Java, and mission-critical financial software. I bridge the gap between hardware and the cloud—from writing microcontroller firmware to deploying OIDC-secured microservices on a self-hosted Kubernetes cluster.
+Software engineer working between hardware and the cloud. At CycloWatt I write the firmware and data pipeline of a bicycle power meter. Before that I maintained mission-critical COBOL systems at UBS and audited IT controls at KPMG.
 
-Currently studying **B.Sc. Software Systems** at the University of Zurich, with a minor in Business Administration.
+I am finishing my **B.Sc. in Informatics** at the University of Zurich (major Software Systems, minor Business Administration) in summer 2027.
 
 ---
 
@@ -42,10 +42,21 @@ flowchart TD
 
 ---
 
+## 🤖 AI Tooling
+
+* **[tandem](https://github.com/doemefu/tandem)**: MCP bridge between two coding agents. One plans and reviews, the other implements.
+* **[homelab-mcp-hub](https://github.com/doemefu/homelab-mcp-hub)**: self-hosted MCP server that gives an assistant read-only access to mail and calendar.
+* **Club assistant** (private): retrieval over a rowing club's document archive with Qdrant. It answers archive questions and prepares meeting documents on its own. An n8n workflow turns ideas from members into structured tasks.
+
+All of it runs on the homelab cluster behind an LLM gateway (LiteLLM) that routes requests between models.
+
+---
+
 ## 🛠 Tech Stack
 
-* **Backend & Embedded:** `Java 21` `Spring Boot` `Spring Authorization Server` `C++` `Python` `COBOL` `PlatformIO`
-* **IoT & Protocols:** `ESP32` `MQTT` `OIDC` `OAuth 2.1` `JWT` `REST` `WebSocket / STOMP`
+* **Backend & Embedded:** `Python` `Java 21` `Spring Boot` `Spring Authorization Server` `C/C++` `COBOL` `Zephyr` `nRF` `PlatformIO`
+* **AI:** `MCP` `Qdrant` `LiteLLM` `n8n`
+* **IoT & Protocols:** `ESP32` `Bluetooth LE` `MQTT` `OIDC` `OAuth 2.1` `JWT` `REST` `WebSocket / STOMP`
 * **DevOps & Infrastructure:** `k3s` `Ansible` `Longhorn` `cert-manager` `Traefik` `Cloudflare Tunnel` `Flux CD` `GitHub Actions` `Docker`
 * **Databases & Observability:** `PostgreSQL` `InfluxDB` `MySQL` `DB2` `Prometheus` `Grafana`
 
@@ -88,18 +99,11 @@ C++ firmware for the ESP32 sensor node that started this journey. Reads temperat
 
 ## 💼 Background
 
+* **Software Engineer @ CycloWatt** | *Firmware and algorithms*
+    Ported the power calculation from Python to a Nordic nRF microcontroller, own the firmware including Bluetooth LE, and set up CI/CD and automated tests.
 * **Application Developer @ UBS** | *Core Cash Accounting*
-    Modernized COBOL batch systems on IBM mainframes and automated cloud infrastructure using Ansible.
-* **IT Audit Intern @ KPMG** | *Assurance Technology Group*
-    Conducted IT audits of ERP systems, focusing on access and change management controls.
-* **Sensor Integration Engineer @ AMZ Racing** | *ETH Zurich Formula Student*
-    Integrated sensors into the pedal box of an electric race car, sparking my initial interest in hardware and embedded systems.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="profile/stats.svg" height="180" alt="GitHub Stats" />
-  <img src="profile/top-langs.svg" height="180" alt="Top Languages" />
-</div>
+    Maintained and modernised COBOL batch and online processing on IBM z/OS and automated cloud infrastructure with Ansible.
+* **IT Audit Intern @ KPMG** | *Assurance Technology*
+    Audited access, change management and IT operations controls for national and international clients.
+* **Pedal Box Engineer @ AMZ Racing** | *ETH Zurich Formula Student*
+    Designed the pedal box with sensor integration for an electric race car, which sparked my interest in hardware and embedded systems.
